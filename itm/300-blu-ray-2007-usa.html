@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>300 (Blu-ray, 2007) - US Release July 31, 2007 | eBay</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f7f7;
+      --surface-2: #f0f0f0;
+      --border: #e5e5e5;
+      --border-strong: #c7c7c7;
+      --text: #191919;
+      --text-muted: #707070;
+      --blue: #3665f3;
+      --blue-hover: #2b50c7;
+      --green: #118a00;
+      --red: #e53238;
+      --yellow: #f5af02;
+      --ebay-green: #86b817;
+      --ebay-blue: #0064d2;
+      --radius: 12px;
+      --radius-pill: 999px;
+      --shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.45;
+      font-size: 14px;
+    }
+
+    a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header */
+    .utility-bar {
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .utility-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 32px;
+      gap: 12px;
+    }
+
+    .utility-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .utility-links a {
+      color: var(--text);
+    }
+
+    .main-header {
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+      background: var(--bg);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logo {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -2.5px;
+      line-height: 1;
+      text-decoration: none !important;
+      user-select: none;
+      flex-shrink: 0;
+    }
+
+    .logo span:nth-child(1) { color: #e53238; }
+    .logo span:nth-child(2) { color: #0064d2; }
+    .logo span:nth-child(3) { color: #f5af02; }
+    .logo span:nth-child(4) { color: #86b817; }
+
+    .search-form {
+      display: flex;
+      flex: 1;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .search-box {
+      display: flex;
+      flex: 1;
+      border: 2px solid var(--text);
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+      height: 44px;
+      background: #fff;
+    }
+
+    .search-box input {
+      flex: 1;
+      border: none;
+      padding: 0 18px;
+      font-size: 15px;
+      outline: none;
+    }
+
+    .search-box select {
+      border: none;
+      border-left: 1px solid var(--border);
+      padding: 0 14px;
+      font-size: 13px;
+      color: var(--text-muted);
+      background: #fff;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .search-btn {
+      background: var(--blue);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-pill);
+      height: 44px;
+      padding: 0 28px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .search-btn:hover {
+      background: var(--blue-hover);
+    }
+
+    .cart-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 12px;
+      border-radius: var(--radius-pill);
+      color: var(--text);
+      font-weight: 600;
+      border: 1px solid transparent;
+      background: none;
+      cursor: pointer;
+    }
+
+    .cart-btn:hover {
+      background: var(--surface);
+    }
+
+    .cart-badge {
+      background: var(--red);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      min-width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 5px;
+    }
+
+    /* Breadcrumbs */
+    .breadcrumbs {
+      padding: 14px 0;
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .breadcrumbs nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .breadcrumbs a {
+      color: var(--text-muted);
+    }
+
+    /* Main Product Grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 32px;
+      margin-top: 4px;
+      align-items: start;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: 76px 1fr;
+      gap: 14px;
+      position: sticky;
+      top: 16px;
+    }
+
+    .thumbs {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .thumb {
+      width: 76px;
+      height: 76px;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      padding: 6px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.15s;
+    }
+
+    .thumb.active,
+    .thumb:hover {
+      border-color: var(--text);
+    }
+
+    .stage {
+      background: var(--surface);
+      border-radius: 16px;
+      min-height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+      position: relative;
+      border: 1px solid var(--border);
+    }
+
+    .watch-pill {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: #fff;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-pill);
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    }
+
+    .watch-pill.active {
+      color: var(--red);
+      border-color: var(--red);
+    }
+
+    .stage-art {
+      width: 100%;
+      max-width: 360px;
+      height: auto;
+      display: block;
+    }
+
+    /* Product Details */
+    .product-title {
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .rating-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+      font-size: 13px;
+    }
+
+    .stars {
+      color: #f5a623;
+      letter-spacing: 1px;
+      font-size: 15px;
+    }
+
+    .seller-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+      gap: 12px;
+    }
+
+    .seller-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .seller-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: #191919;
+      color: #fff;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+
+    .seller-name {
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .seller-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 16px 0;
+    }
+
+    .price-block {
+      margin-bottom: 16px;
+    }
+
+    .price-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      font-weight: 600;
+    }
+
+    .price-main {
+      font-size: 28px;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .price-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .condition-group {
+      margin-bottom: 18px;
+    }
+
+    .condition-header {
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .condition-pills {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .cond-pill {
+      border: 1.5px solid var(--border-strong);
+      background: #fff;
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-size: 13px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      transition: all 0.15s;
+    }
+
+    .cond-pill strong {
+      font-size: 13px;
+    }
+
+    .cond-pill span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .cond-pill.active {
+      border-color: var(--text);
+      background: var(--surface);
+      box-shadow: inset 0 0 0 1px var(--text);
+    }
+
+    .cta-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .btn {
+      width: 100%;
+      height: 46px;
+      border-radius: var(--radius-pill);
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1.5px solid var(--blue);
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .btn-primary {
+      background: var(--blue);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--blue-hover);
+      border-color: var(--blue-hover);
+    }
+
+    .btn-secondary {
+      background: #fff;
+      color: var(--blue);
+    }
+
+    .btn-secondary:hover {
+      background: #f0f4ff;
+    }
+
+    .btn-ghost {
+      background: #fff;
+      color: var(--text);
+      border-color: var(--border-strong);
+      font-weight: 600;
+    }
+
+    .btn-ghost:hover {
+      background: var(--surface);
+    }
+
+    .meta-table {
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      row-gap: 10px;
+      column-gap: 12px;
+      font-size: 13px;
+    }
+
+    .meta-label {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .guarantee-box {
+      margin-top: 16px;
+      padding: 12px 14px;
+      background: #f3f7ff;
+      border: 1px solid #d6e2ff;
+      border-radius: var(--radius);
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 13px;
+    }
+
+    /* Tabs & Lower Sections */
+    .lower-section {
+      margin-top: 40px;
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      background: none;
+      border: none;
+      border-bottom: 3px solid transparent;
+      padding: 10px 16px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      color: var(--text);
+      border-bottom-color: var(--text);
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .panel-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      background: #fff;
+    }
+
+    .panel-card h2 {
+      font-size: 18px;
+      margin-bottom: 16px;
+    }
+
+    .specs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px 32px;
+    }
+
+    .spec-row {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      gap: 8px;
+      padding: 6px 0;
+      border-bottom: 1px solid #f0f0f0;
+      font-size: 13px;
+    }
+
+    .spec-key {
+      color: var(--text-muted);
+    }
+
+    .spec-val {
+      font-weight: 500;
+    }
+
+    .features-list {
+      margin-top: 14px;
+      padding-left: 18px;
+      display: grid;
+      gap: 6px;
+      font-size: 14px;
+    }
+
+    .reviews-summary {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+
+    .review-score {
+      text-align: center;
+      background: var(--surface);
+      padding: 20px;
+      border-radius: var(--radius);
+    }
+
+    .review-score .big {
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: 44px 1fr 34px;
+      gap: 10px;
+      align-items: center;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+
+    .bar-track {
+      height: 8px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      background: #f5a623;
+    }
+
+    .review-item {
+      border-top: 1px solid var(--border);
+      padding: 16px 0;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 56px;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 28px 0;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #191919;
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: var(--radius-pill);
+      font-size: 14px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      box-shadow: var(--shadow);
+      z-index: 100;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery {
+        position: static;
+        grid-template-columns: 1fr;
+      }
+
+      .thumbs {
+        flex-direction: row;
+        order: 2;
+        overflow-x: auto;
+      }
+
+      .stage {
+        min-height: 360px;
+      }
+
+      .specs-grid,
+      .reviews-summary {
+        grid-template-columns: 1fr;
+      }
+
+      .header-inner {
+        flex-wrap: wrap;
+      }
+
+      .search-box select {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-links">
+        <span>Hi! <a href="#signin">Sign in</a> or <a href="#register">register</a></span>
+        <a href="#deals">Daily Deals</a>
+        <a href="#help">Help &amp; Contact</a>
+      </div>
+      <div class="utility-links">
+        <a href="#ship">Ship to US</a>
+        <a href="#sell">Sell</a>
+        <a href="#watchlist" id="top-watch-link">Watchlist</a>
+        <button class="cart-btn" id="cart-open-btn" type="button" aria-label="Shopping cart">
+          Cart <span class="cart-badge" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home" aria-label="eBay home">
+        <span>e</span><span>b</span><span>a</span><span>y</span>
+      </a>
+      <form class="search-form" onsubmit="event.preventDefault(); showToast('Showing results for: ' + (this.q.value || '300 Blu-ray 2007'));">
+        <div class="search-box">
+          <input name="q" type="text" value="300 Blu-ray 2007" placeholder="Search for anything" />
+          <select aria-label="Select a category">
+            <option>Movies &amp; TV</option>
+            <option>DVDs &amp; Blu-ray Discs</option>
+            <option>All Categories</option>
+          </select>
+        </div>
+        <button class="search-btn" type="submit">Search</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+      <nav aria-label="Breadcrumb">
+        <a href="#home">eBay</a> &rsaquo;
+        <a href="#movies">Movies &amp; TV</a> &rsaquo;
+        <a href="#bluray">DVDs &amp; Blu-ray Discs</a> &rsaquo;
+        <span>300 (Blu-ray, 2007)</span>
+      </nav>
+      <div>
+        <span>eBay item number: <strong>256581415649</strong></span>
+      </div>
+    </div>
+
+    <!-- Product Hero -->
+    <section class="product-grid">
+      <!-- Image Gallery (Self-contained SVG artwork) -->
+      <div class="gallery">
+        <div class="thumbs" id="thumbs">
+          <button class="thumb active" type="button" data-view="front" aria-label="Front cover view">
+            <svg viewBox="0 0 60 76" width="44" height="56">
+              <rect x="2" y="2" width="56" height="72" rx="4" fill="#0d4f9c"/>
+              <rect x="6" y="14" width="48" height="56" rx="2" fill="#2c1208"/>
+              <text x="30" y="11" text-anchor="middle" fill="#fff" font-size="6.5" font-weight="700">BLU-RAY</text>
+              <text x="30" y="47" text-anchor="middle" fill="#d9381e" font-size="22" font-weight="900">300</text>
+            </svg>
+          </button>
+          <button class="thumb" type="button" data-view="disc" aria-label="Blu-ray disc view">
+            <svg viewBox="0 0 60 60" width="46" height="46">
+              <circle cx="30" cy="30" r="27" fill="#1b1411" stroke="#0d4f9c" stroke-width="2"/>
+              <circle cx="30" cy="30" r="7" fill="#e5e5e5"/>
+              <text x="30" y="17" text-anchor="middle" fill="#e23d28" font-size="11" font-weight="900">300</text>
+            </svg>
+          </button>
+          <button class="thumb" type="button" data-view="back" aria-label="Back cover specs view">
+            <svg viewBox="0 0 60 76" width="44" height="56">
+              <rect x="2" y="2" width="56" height="72" rx="4" fill="#1f1f1f"/>
+              <rect x="8" y="10" width="44" height="6" rx="1" fill="#d9381e"/>
+              <rect x="8" y="22" width="44" height="3" fill="#888"/>
+              <rect x="8" y="28" width="38" height="3" fill="#888"/>
+              <rect x="8" y="34" width="42" height="3" fill="#888"/>
+              <rect x="8" y="54" width="22" height="14" fill="#fff"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="stage">
+          <button class="watch-pill" id="watch-btn" type="button">
+            <span id="watch-heart">&#9825;</span>
+            <span id="watch-count">14</span>
+          </button>
+
+          <!-- Front Cover -->
+          <svg id="view-front" class="stage-art" viewBox="0 0 320 400" role="img" aria-label="300 (2007) Blu-ray Front Cover">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#8b2514"/>
+                <stop offset="55%" stop-color="#3c150c"/>
+                <stop offset="100%" stop-color="#0f0705"/>
+              </linearGradient>
+              <linearGradient id="caseBlue" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#0a58b8"/>
+                <stop offset="50%" stop-color="#0d6efd"/>
+                <stop offset="100%" stop-color="#084298"/>
+              </linearGradient>
+            </defs>
+            <!-- Keep case outer -->
+            <rect x="16" y="8" width="288" height="384" rx="16" fill="url(#caseBlue)" />
+            <rect x="16" y="8" width="288" height="384" rx="16" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="2" />
+            <!-- Blu-ray top banner -->
+            <text x="160" y="34" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800" letter-spacing="3">BLU-RAY DISC</text>
+            <!-- Artwork inset -->
+            <rect x="28" y="48" width="264" height="328" rx="4" fill="url(#sky)" />
+            <!-- Stylized sun & silhouette spears -->
+            <circle cx="160" cy="185" r="78" fill="#d97a2b" opacity="0.28" />
+            <line x1="64" y1="360" x2="112" y2="155" stroke="#120806" stroke-width="3" />
+            <line x1="88" y1="360" x2="132" y2="148" stroke="#120806" stroke-width="2.5" />
+            <line x1="256" y1="360" x2="208" y2="155" stroke="#120806" stroke-width="3" />
+            <line x1="232" y1="360" x2="188" y2="148" stroke="#120806" stroke-width="2.5" />
+            <!-- Shield circle -->
+            <circle cx="160" cy="242" r="56" fill="#2a120b" stroke="#a66a2e" stroke-width="6" />
+            <path d="M160 198 L178 262 L160 250 L142 262 Z" fill="#a66a2e" opacity="0.85" />
+            <!-- Title -->
+            <text x="160" y="138" text-anchor="middle" fill="#e53227" font-size="96" font-weight="900" letter-spacing="4" style="font-family: Georgia, serif;">300</text>
+            <text x="160" y="160" text-anchor="middle" fill="#f3d6b4" font-size="11" font-weight="700" letter-spacing="2.5">PREPARE FOR GLORY</text>
+            <text x="160" y="330" text-anchor="middle" fill="#f5e6d3" font-size="11" font-weight="600" letter-spacing="1.2">GERARD BUTLER &bull; LENA HEADEY</text>
+            <text x="160" y="346" text-anchor="middle" fill="#c9a581" font-size="10" letter-spacing="1">A FILM BY ZACK SNYDER</text>
+            <text x="160" y="366" text-anchor="middle" fill="#ffffff" font-size="9" opacity="0.8">WARNER HOME VIDEO &bull; 1080p HD &bull; RATED R</text>
+          </svg>
+
+          <!-- Disc View -->
+          <svg id="view-disc" class="stage-art" viewBox="0 0 320 320" style="display:none;" role="img" aria-label="300 (2007) Blu-ray Disc">
+            <defs>
+              <radialGradient id="discGrad" cx="50%" cy="40%" r="60%">
+                <stop offset="0%" stop-color="#5a1e13"/>
+                <stop offset="65%" stop-color="#1a0d0a"/>
+                <stop offset="100%" stop-color="#0b0b0b"/>
+              </radialGradient>
+            </defs>
+            <circle cx="160" cy="160" r="144" fill="url(#discGrad)" stroke="#0d6efd" stroke-width="5" />
+            <circle cx="160" cy="160" r="134" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1" />
+            <circle cx="160" cy="160" r="36" fill="#d9d9d9" stroke="#888" stroke-width="2" />
+            <circle cx="160" cy="160" r="16" fill="#f7f7f7" />
+            <text x="160" y="96" text-anchor="middle" fill="#e53227" font-size="58" font-weight="900" style="font-family: Georgia, serif;">300</text>
+            <text x="160" y="238" text-anchor="middle" fill="#f5e6d3" font-size="13" font-weight="700" letter-spacing="2">BLU-RAY DISC</text>
+            <text x="160" y="256" text-anchor="middle" fill="#c9a581" font-size="10">WARNER HOME VIDEO &bull; 2007 &bull; REGION A</text>
+            <text x="160" y="272" text-anchor="middle" fill="#c9a581" font-size="9">116 MIN &bull; 2.40:1 &bull; RATED R &bull; PCM 5.1 / TRUEHD 5.1</text>
+          </svg>
+
+          <!-- Back Cover View -->
+          <svg id="view-back" class="stage-art" viewBox="0 0 320 400" style="display:none;" role="img" aria-label="300 (2007) Blu-ray Back Cover Specifications">
+            <rect x="16" y="8" width="288" height="384" rx="16" fill="#0d6efd" />
+            <rect x="28" y="28" width="264" height="348" rx="4" fill="#181210" />
+            <rect x="44" y="48" width="232" height="36" rx="4" fill="#8b1e16" />
+            <text x="160" y="72" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="800" letter-spacing="1.5">THIS IS SPARTA!</text>
+            <text x="46" y="114" fill="#f2e6da" font-size="11.5" font-weight="700">SPECIAL FEATURES</text>
+            <text x="46" y="134" fill="#cbb9a8" font-size="10">&bull; Commentary by Director Zack Snyder</text>
+            <text x="46" y="150" fill="#cbb9a8" font-size="10">&bull; The 300 - Fact or Fiction? (24 min)</text>
+            <text x="46" y="166" fill="#cbb9a8" font-size="10">&bull; Who Were the Spartans? (4 min)</text>
+            <text x="46" y="182" fill="#cbb9a8" font-size="10">&bull; Deleted Scenes with Director Intro</text>
+            <text x="46" y="198" fill="#cbb9a8" font-size="10">&bull; 12 Production Webisodes (38 min)</text>
+            <line x1="46" y1="216" x2="274" y2="216" stroke="#4a3730" stroke-width="1" />
+            <text x="46" y="238" fill="#f2e6da" font-size="11.5" font-weight="700">TECHNICAL SPECS (US RELEASE)</text>
+            <text x="46" y="256" fill="#cbb9a8" font-size="10">Release Date: July 31, 2007</text>
+            <text x="46" y="272" fill="#cbb9a8" font-size="10">Video: 1080p HD VC-1 / 2.40:1 Widescreen</text>
+            <text x="46" y="288" fill="#cbb9a8" font-size="10">Audio: PCM 5.1, Dolby TrueHD 5.1, DD 5.1</text>
+            <text x="46" y="304" fill="#cbb9a8" font-size="10">Subtitles: English, French, Spanish</text>
+            <!-- UPC Barcode box -->
+            <rect x="46" y="322" width="128" height="40" rx="2" fill="#ffffff" />
+            <g fill="#000">
+              <rect x="54" y="327" width="3" height="22"/><rect x="60" y="327" width="2" height="22"/>
+              <rect x="65" y="327" width="4" height="22"/><rect x="72" y="327" width="2" height="22"/>
+              <rect x="78" y="327" width="5" height="22"/><rect x="86" y="327" width="2" height="22"/>
+              <rect x="92" y="327" width="3" height="22"/><rect x="98" y="327" width="4" height="22"/>
+              <rect x="106" y="327" width="2" height="22"/><rect x="112" y="327" width="5" height="22"/>
+              <rect x="120" y="327" width="2" height="22"/><rect x="126" y="327" width="4" height="22"/>
+              <rect x="134" y="327" width="2" height="22"/><rect x="140" y="327" width="5" height="22"/>
+              <rect x="149" y="327" width="3" height="22"/><rect x="156" y="327" width="4" height="22"/>
+            </g>
+            <text x="110" y="358" text-anchor="middle" fill="#000" font-size="9" font-family="monospace">0 85391 16103 5</text>
+            <!-- R Rating box -->
+            <rect x="218" y="326" width="54" height="34" fill="#fff" rx="2" />
+            <text x="245" y="346" text-anchor="middle" fill="#000" font-size="18" font-weight="900">R</text>
+            <text x="245" y="356" text-anchor="middle" fill="#000" font-size="7" font-weight="700">RESTRICTED</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Right Column: Buy Box -->
+      <div>
+        <h1 class="product-title">300 (Blu-ray Disc, 2007) &ndash; Warner Home Video, US Release</h1>
+        <p class="subtitle">Released July 31, 2007 &bull; UPC: 085391161035 &bull; Gerard Butler, Lena Headey, Dir. Zack Snyder</p>
+
+        <div class="rating-row">
+          <span class="stars" aria-label="4.9 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <a href="#reviews" id="jump-reviews"><strong>4.9</strong> (59 product ratings)</a>
+          <span>&bull;</span>
+          <span>Region A (US)</span>
+        </div>
+
+        <div class="seller-card">
+          <div class="seller-left">
+            <div class="seller-avatar">FP</div>
+            <div>
+              <div><a class="seller-name" href="#seller">FoggypawsOutlet</a> <span class="seller-meta">(8,654)</span></div>
+              <div class="seller-meta">99.6% positive feedback &bull; Ships from United States</div>
+            </div>
+          </div>
+          <a href="#seller-contact" style="font-size:13px;font-weight:600;">Contact seller</a>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="price-block">
+          <div class="price-label">Price</div>
+          <div class="price-main" id="price-display">US $2.99</div>
+          <div class="price-sub">Condition: <strong id="cond-label">Very Good</strong> &bull; List Price (MSRP) $9.98</div>
+        </div>
+
+        <div class="condition-group">
+          <div class="condition-header">Select condition:</div>
+          <div class="condition-pills" id="cond-pills">
+            <button class="cond-pill active" type="button" data-cond="Very Good" data-price="2.99" data-note="Blu-ray disc, case, insert, and artwork are in great shape with minimal wear.">
+              <strong>Very Good</strong>
+              <span>$2.99</span>
+            </button>
+            <button class="cond-pill" type="button" data-cond="Good" data-price="1.99" data-note="Tested and plays cleanly. Light cosmetic wear on outer case.">
+              <strong>Good</strong>
+              <span>$1.99</span>
+            </button>
+            <button class="cond-pill" type="button" data-cond="Brand New" data-price="9.98" data-note="Factory sealed 2007 US Blu-ray release from Warner Home Video.">
+              <strong>Brand New</strong>
+              <span>$9.98</span>
+            </button>
+          </div>
+          <p id="cond-note" style="margin-top:8px;font-size:12px;color:var(--text-muted);">
+            Blu-ray disc, case, insert, and artwork are in great shape with minimal wear.
+          </p>
+        </div>
+
+        <div class="cta-stack">
+          <button class="btn btn-primary" id="buy-now-btn" type="button">Buy It Now</button>
+          <button class="btn btn-secondary" id="add-cart-btn" type="button">Add to cart</button>
+          <button class="btn btn-ghost" id="watch-cta-btn" type="button">&#9825; Add to Watchlist</button>
+        </div>
+
+        <div class="meta-table">
+          <div class="meta-label">Shipping:</div>
+          <div>
+            <strong>Free</strong> USPS Media Mail (United States)
+            <div style="color:var(--text-muted);font-size:12px;">Estimated delivery within 4&ndash;7 business days</div>
+          </div>
+
+          <div class="meta-label">Returns:</div>
+          <div>30 days returns. Seller pays for return shipping.</div>
+
+          <div class="meta-label">Payments:</div>
+          <div>PayPal, Visa, Mastercard, American Express, Google Pay, Apple Pay</div>
+        </div>
+
+        <div class="guarantee-box">
+          <strong style="color:var(--ebay-blue);font-size:16px;">&#10003;</strong>
+          <div>
+            <strong>eBay Money Back Guarantee</strong><br />
+            Get the item you ordered or your money back.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lower Tabbed Section -->
+    <section class="lower-section" id="details">
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" type="button" data-tab="specifics">Item specifics</button>
+        <button class="tab-btn" type="button" data-tab="features">About &amp; Special Features</button>
+        <button class="tab-btn" type="button" data-tab="reviews" id="reviews-tab-btn">Ratings &amp; Reviews (59)</button>
+      </div>
+
+      <!-- Tab 1: Item specifics -->
+      <div class="tab-panel active" id="tab-specifics">
+        <div class="panel-card">
+          <h2>Item specifics</h2>
+          <div class="specs-grid">
+            <div class="spec-row"><span class="spec-key">Movie/TV Title</span><span class="spec-val">300</span></div>
+            <div class="spec-row"><span class="spec-key">Format</span><span class="spec-val">Blu-ray (1 Disc)</span></div>
+            <div class="spec-row"><span class="spec-key">US Release Date</span><span class="spec-val">July 31, 2007</span></div>
+            <div class="spec-row"><span class="spec-key">Studio</span><span class="spec-val">Warner Home Video</span></div>
+            <div class="spec-row"><span class="spec-key">Director</span><span class="spec-val">Zack Snyder</span></div>
+            <div class="spec-row"><span class="spec-key">Starring</span><span class="spec-val">Gerard Butler, Lena Headey, David Wenham</span></div>
+            <div class="spec-row"><span class="spec-key">Genre</span><span class="spec-val">Action &amp; Adventure</span></div>
+            <div class="spec-row"><span class="spec-key">Rating</span><span class="spec-val">R</span></div>
+            <div class="spec-row"><span class="spec-key">Run Time</span><span class="spec-val">116 min</span></div>
+            <div class="spec-row"><span class="spec-key">Aspect Ratio</span><span class="spec-val">2.40:1 Widescreen</span></div>
+            <div class="spec-row"><span class="spec-key">Video Codec</span><span class="spec-val">1080p HD (VC-1)</span></div>
+            <div class="spec-row"><span class="spec-key">Audio</span><span class="spec-val">English PCM 5.1, Dolby TrueHD 5.1, DD 5.1</span></div>
+            <div class="spec-row"><span class="spec-key">Subtitles</span><span class="spec-val">English, French, Spanish</span></div>
+            <div class="spec-row"><span class="spec-key">Region Code</span><span class="spec-val">Region A (US / Canada)</span></div>
+            <div class="spec-row"><span class="spec-key">UPC</span><span class="spec-val">085391161035</span></div>
+            <div class="spec-row"><span class="spec-key">eBay Product ID (ePID)</span><span class="spec-val">6046044095</span></div>
+            <div class="spec-row"><span class="spec-key">Dimensions</span><span class="spec-val">6.73 in &times; 5.39 in &times; 0.48 in</span></div>
+            <div class="spec-row"><span class="spec-key">Weight</span><span class="spec-val">0.19 lb</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: About & Special Features -->
+      <div class="tab-panel" id="tab-features">
+        <div class="panel-card">
+          <h2>About this product</h2>
+          <p style="margin-bottom:14px;">
+            Based on the epic graphic novel by Frank Miller and Lynn Varley and directed by Zack Snyder,
+            <em>300</em> retells the ancient Battle of Thermopylae, where King Leonidas (Gerard Butler) and
+            300 Spartans fight to the death against Xerxes (Rodrigo Santoro) and the massive Persian army.
+            The original July 31, 2007 US Blu-ray edition from Warner Home Video presents the film in
+            1080p high definition (VC-1) with both uncompressed PCM 5.1 and Dolby TrueHD 5.1 English audio.
+          </p>
+          <h3 style="font-size:15px;margin-top:16px;">Bonus &amp; Special Features</h3>
+          <ul class="features-list">
+            <li>Audio Commentary with Director Zack Snyder, Writer Kurt Johnstad, and DP Larry Fong</li>
+            <li><em>The 300 &ndash; Fact or Fiction?</em> featurette (24 min)</li>
+            <li><em>Who Were the Spartans? The Warriors of 300</em> (4 min)</li>
+            <li><em>Making of 300</em> and <em>Making 300 in Images</em></li>
+            <li>Deleted Scenes with introduction by Zack Snyder</li>
+            <li>12 Production Webisodes (38 min total)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Tab 3: Ratings & Reviews -->
+      <div class="tab-panel" id="tab-reviews">
+        <div class="panel-card" id="reviews">
+          <h2>Ratings and reviews</h2>
+          <div class="reviews-summary">
+            <div class="review-score">
+              <div class="big">4.9</div>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">59 product ratings</div>
+            </div>
+            <div>
+              <div class="bar-row"><span>5 star</span><div class="bar-track"><div class="bar-fill" style="width:90%"></div></div><span>53</span></div>
+              <div class="bar-row"><span>4 star</span><div class="bar-track"><div class="bar-fill" style="width:8%"></div></div><span>5</span></div>
+              <div class="bar-row"><span>3 star</span><div class="bar-track"><div class="bar-fill" style="width:2%"></div></div><span>1</span></div>
+              <div class="bar-row"><span>2 star</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span>0</span></div>
+              <div class="bar-row"><span>1 star</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span>0</span></div>
+            </div>
+          </div>
+
+          <div class="review-item">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <strong>Great early Blu-ray release</strong>
+            <p style="margin-top:4px;font-size:13px;color:var(--text-muted);">Having both uncompressed PCM 5.1 and Dolby TrueHD 5.1 on the 2007 disc still sounds fantastic on a surround system.</p>
+          </div>
+          <div class="review-item">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <strong>Fast shipping, clean case</strong>
+            <p style="margin-top:4px;font-size:13px;color:var(--text-muted);">Disc played with zero issues and the cover art looks great for a classic release.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>Mockup product page styled for eBay.com (en-US) &bull; Not affiliated with eBay Inc. or Warner Bros. Entertainment.</span>
+      <span>US Release: July 31, 2007 &bull; UPC: 085391161035</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const toast = document.getElementById("toast");
+    let toastTimer;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
+    }
+
+    // Gallery thumbnail switching
+    const views = {
+      front: document.getElementById("view-front"),
+      disc: document.getElementById("view-disc"),
+      back: document.getElementById("view-back")
+    };
+    document.querySelectorAll(".thumb").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".thumb").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const target = btn.dataset.view;
+        Object.keys(views).forEach(k => {
+          views[k].style.display = k === target ? "block" : "none";
+        });
+      });
+    });
+
+    // Condition pills
+    const priceDisplay = document.getElementById("price-display");
+    const condLabel = document.getElementById("cond-label");
+    const condNote = document.getElementById("cond-note");
+    document.querySelectorAll(".cond-pill").forEach(pill => {
+      pill.addEventListener("click", () => {
+        document.querySelectorAll(".cond-pill").forEach(p => p.classList.remove("active"));
+        pill.classList.add("active");
+        priceDisplay.textContent = "US $" + pill.dataset.price;
+        condLabel.textContent = pill.dataset.cond;
+        condNote.textContent = pill.dataset.note;
+      });
+    });
+
+    // Cart counter
+    let cartCount = 0;
+    const cartCountEl = document.getElementById("cart-count");
+    document.getElementById("add-cart-btn").addEventListener("click", () => {
+      cartCount += 1;
+      cartCountEl.textContent = cartCount;
+      showToast("Added 300 (Blu-ray, 2007) to cart");
+    });
+
+    document.getElementById("buy-now-btn").addEventListener("click", () => {
+      showToast("Proceeding to checkout (" + priceDisplay.textContent + ")");
+    });
+
+    document.getElementById("cart-open-btn").addEventListener("click", () => {
+      showToast(cartCount ? "You have " + cartCount + " item(s) in your cart" : "Your cart is currently empty");
+    });
+
+    // Watchlist toggle
+    let watching = false;
+    let watchNum = 14;
+    const watchBtn = document.getElementById("watch-btn");
+    const watchCtaBtn = document.getElementById("watch-cta-btn");
+    const watchHeart = document.getElementById("watch-heart");
+    const watchCount = document.getElementById("watch-count");
+
+    function toggleWatch() {
+      watching = !watching;
+      watchNum += watching ? 1 : -1;
+      watchCount.textContent = watchNum;
+      watchHeart.innerHTML = watching ? "&#9829;" : "&#9825;";
+      watchBtn.classList.toggle("active", watching);
+      watchCtaBtn.innerHTML = watching ? "&#9829; Watching" : "&#9825; Add to Watchlist";
+      showToast(watching ? "Added to your Watchlist" : "Removed from Watchlist");
+    }
+
+    watchBtn.addEventListener("click", toggleWatch);
+    watchCtaBtn.addEventListener("click", toggleWatch);
+
+    // Tabs
+    function activateTab(tabName) {
+      document.querySelectorAll(".tab-btn").forEach(b => {
+        b.classList.toggle("active", b.dataset.tab === tabName);
+      });
+      document.querySelectorAll(".tab-panel").forEach(p => {
+        p.classList.toggle("active", p.id === "tab-" + tabName);
+      });
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => activateTab(btn.dataset.tab));
+    });
+
+    document.getElementById("jump-reviews").addEventListener("click", () => {
+      activateTab("reviews");
+    });
+  </script>
+</body>
+</html>
