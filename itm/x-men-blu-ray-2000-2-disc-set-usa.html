@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>X-Men (Blu-ray Disc, 2000, 2-Disc Set) 024543575283 | eBay</title>
+  <style>
+    :root {
+      --ebay-blue: #3665f3;
+      --ebay-blue-hover: #2851cc;
+      --ebay-dark: #191919;
+      --ebay-gray: #707070;
+      --ebay-light-bg: #f7f7f7;
+      --ebay-border: #e5e5e5;
+      --ebay-red: #e53238;
+      --ebay-green: #5ba71b;
+      --ebay-yellow: #f5af02;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      color: var(--ebay-dark);
+      background-color: #ffffff;
+      line-height: 1.45;
+      font-size: 14px;
+    }
+
+    a {
+      color: var(--ebay-blue);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Top Utility Bar */
+    .top-bar {
+      border-bottom: 1px solid var(--ebay-border);
+      font-size: 12px;
+      padding: 6px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1320px;
+      margin: 0 auto;
+    }
+
+    .top-bar-left a,
+    .top-bar-right a {
+      color: var(--ebay-dark);
+      margin-right: 16px;
+    }
+
+    .top-bar-right a:last-child {
+      margin-right: 0;
+    }
+
+    /* Main Header */
+    .header {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 1px solid var(--ebay-border);
+    }
+
+    .logo {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -2px;
+      line-height: 1;
+      user-select: none;
+    }
+
+    .logo .e { color: var(--ebay-red); }
+    .logo .b { color: var(--ebay-blue); }
+    .logo .a { color: var(--ebay-yellow); }
+    .logo .y { color: var(--ebay-green); }
+
+    .search-wrap {
+      flex: 1;
+      display: flex;
+      border: 2px solid #191919;
+      border-radius: 24px;
+      overflow: hidden;
+    }
+
+    .search-wrap input {
+      flex: 1;
+      border: none;
+      padding: 10px 18px;
+      font-size: 15px;
+      outline: none;
+    }
+
+    .search-wrap select {
+      border: none;
+      border-left: 1px solid var(--ebay-border);
+      padding: 0 14px;
+      background: #fff;
+      font-size: 13px;
+      color: var(--ebay-gray);
+      outline: none;
+    }
+
+    .search-btn {
+      background: var(--ebay-blue);
+      color: #fff;
+      border: none;
+      padding: 10px 32px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .search-btn:hover {
+      background: var(--ebay-blue-hover);
+    }
+
+    /* Breadcrumb */
+    .breadcrumb {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      font-size: 12px;
+      color: var(--ebay-gray);
+    }
+
+    .breadcrumb a {
+      color: var(--ebay-gray);
+    }
+
+    .breadcrumb span {
+      margin: 0 6px;
+    }
+
+    /* Product Layout */
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 8px 24px 48px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: 76px 1fr 440px;
+      gap: 24px;
+      align-items: start;
+    }
+
+    /* Thumbnails */
+    .thumbs {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .thumb-btn {
+      border: 2px solid var(--ebay-border);
+      border-radius: 8px;
+      overflow: hidden;
+      cursor: pointer;
+      background: var(--ebay-light-bg);
+      padding: 2px;
+      width: 72px;
+      height: 88px;
+    }
+
+    .thumb-btn.active {
+      border-color: #191919;
+    }
+
+    .thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+
+    /* Main Image Stage */
+    .image-stage {
+      background: var(--ebay-light-bg);
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 520px;
+      position: relative;
+    }
+
+    .image-stage img {
+      max-width: 100%;
+      max-height: 480px;
+      border-radius: 6px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
+    }
+
+    .watch-badge {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: #fff;
+      border: 1px solid var(--ebay-border);
+      border-radius: 20px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Buy Box */
+    .buy-box h1 {
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 12px;
+    }
+
+    .seller-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid var(--ebay-border);
+      border-bottom: 1px solid var(--ebay-border);
+      padding: 12px 0;
+      margin-bottom: 16px;
+      font-size: 13px;
+    }
+
+    .seller-name {
+      font-weight: 700;
+      color: var(--ebay-dark);
+    }
+
+    .seller-meta {
+      color: var(--ebay-gray);
+      font-size: 12px;
+    }
+
+    .price-block {
+      margin-bottom: 16px;
+    }
+
+    .price {
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .price-note {
+      font-size: 13px;
+      color: var(--ebay-gray);
+      margin-top: 2px;
+    }
+
+    .info-row {
+      display: grid;
+      grid-template-columns: 95px 1fr;
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+
+    .info-label {
+      color: var(--ebay-gray);
+    }
+
+    .qty-input {
+      width: 60px;
+      padding: 6px 8px;
+      border: 1px solid #b5b5b5;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .cta-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 20px 0;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px 20px;
+      border-radius: 24px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid transparent;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background: var(--ebay-blue);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--ebay-blue-hover);
+    }
+
+    .btn-secondary {
+      background: #fff;
+      color: var(--ebay-blue);
+      border-color: var(--ebay-blue);
+    }
+
+    .btn-secondary:hover {
+      background: #f0f5ff;
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--ebay-dark);
+      border-color: #191919;
+    }
+
+    .shipping-box {
+      border-top: 1px solid var(--ebay-border);
+      padding-top: 14px;
+      font-size: 13px;
+    }
+
+    .shipping-box .info-row {
+      margin-bottom: 10px;
+    }
+
+    /* Tabs & Details Section */
+    .details-section {
+      margin-top: 40px;
+      border-top: 1px solid var(--ebay-border);
+    }
+
+    .tabs {
+      display: flex;
+      gap: 28px;
+      border-bottom: 1px solid var(--ebay-border);
+      margin-bottom: 24px;
+    }
+
+    .tab-btn {
+      background: none;
+      border: none;
+      padding: 14px 4px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ebay-gray);
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+    }
+
+    .tab-btn.active {
+      color: var(--ebay-dark);
+      border-bottom-color: var(--ebay-dark);
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .specs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px 40px;
+      margin-bottom: 24px;
+    }
+
+    .spec-item {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      padding: 6px 0;
+      border-bottom: 1px solid #f0f0f0;
+      font-size: 14px;
+    }
+
+    .spec-key {
+      color: var(--ebay-gray);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 16px;
+    }
+
+    .feature-card {
+      background: var(--ebay-light-bg);
+      padding: 18px 20px;
+      border-radius: 10px;
+    }
+
+    .feature-card h3 {
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    .feature-card ul {
+      padding-left: 18px;
+    }
+
+    .feature-card li {
+      margin-bottom: 6px;
+    }
+
+    .synopsis {
+      font-size: 15px;
+      max-width: 820px;
+      margin-bottom: 18px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--ebay-border);
+      background: var(--ebay-light-bg);
+      padding: 24px;
+      font-size: 12px;
+      color: var(--ebay-gray);
+      text-align: center;
+    }
+
+    @media (max-width: 980px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+      .thumbs {
+        flex-direction: row;
+        order: 2;
+      }
+      .image-stage {
+        order: 1;
+        min-height: 360px;
+      }
+      .buy-box {
+        order: 3;
+      }
+      .specs-grid,
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="top-bar-left">
+      <span>Hi! <a href="#">Sign in</a> or <a href="#">register</a></span>
+      <a href="#">Daily Deals</a>
+      <a href="#">Brand Outlet</a>
+      <a href="#">Help &amp; Contact</a>
+    </div>
+    <div class="top-bar-right">
+      <a href="#">Sell</a>
+      <a href="#">Watchlist</a>
+      <a href="#">My eBay</a>
+      <a href="#">Cart (0)</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo" aria-label="eBay">
+      <span class="e">e</span><span class="b">b</span><span class="a">a</span><span class="y">y</span>
+    </div>
+    <form class="search-wrap" onsubmit="event.preventDefault();">
+      <input type="text" value="X-Men Blu-ray 2000 2-Disc Set" aria-label="Search for anything" />
+      <select aria-label="Select a category">
+        <option>DVDs &amp; Blu-ray Discs</option>
+        <option>All Categories</option>
+      </select>
+      <button type="submit" class="search-btn">Search</button>
+    </form>
+  </header>
+
+  <!-- Breadcrumb -->
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="#">eBay</a><span>&gt;</span>
+    <a href="#">Movies &amp; TV</a><span>&gt;</span>
+    <a href="#">DVDs &amp; Blu-ray Discs</a><span>&gt;</span>
+    <span>X-Men (Blu-ray Disc, 2000, 2-Disc Set)</span>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container">
+    <section class="product-grid">
+      <!-- Thumbnail Rail -->
+      <div class="thumbs">
+        <button class="thumb-btn active" onclick="swapImage(this, 'images/024543575283_front.jpg', 'X-Men Blu-ray front cover')">
+          <img src="images/024543575283_front.jpg" alt="Front cover thumbnail" />
+        </button>
+        <button class="thumb-btn" onclick="swapImage(this, 'images/024543575283_back.jpg', 'X-Men Blu-ray back cover')">
+          <img src="images/024543575283_back.jpg" alt="Back cover thumbnail" />
+        </button>
+      </div>
+
+      <!-- Main Image -->
+      <div class="image-stage">
+        <button class="watch-badge" id="watchBtn" onclick="toggleWatch()">♡ 12 watchers</button>
+        <img id="mainImg" src="images/024543575283_front.jpg" alt="X-Men Blu-ray front cover" />
+      </div>
+
+      <!-- Buy Box -->
+      <aside class="buy-box">
+        <h1>X-Men (Blu-ray Disc, 2000, 2-Disc Set) – Widescreen, PG-13, Bryan Singer</h1>
+
+        <div class="seller-card">
+          <div>
+            <div class="seller-name">cinema_vault_us (1,482)</div>
+            <div class="seller-meta">99.6% positive feedback · Sample Seller</div>
+          </div>
+          <a href="#">Contact seller</a>
+        </div>
+
+        <div class="price-block">
+          <div class="price">US $9.99</div>
+          <div class="price-note">or Best Offer (sample listing price)</div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-label">Condition:</div>
+          <div><strong>Very Good</strong> – Pre-owned 2-disc Blu-ray set in original case.</div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-label">Quantity:</div>
+          <div>
+            <input type="number" class="qty-input" value="1" min="1" max="3" aria-label="Quantity" />
+            <span style="color: var(--ebay-gray); margin-left: 8px; font-size: 13px;">3 available</span>
+          </div>
+        </div>
+
+        <div class="cta-stack">
+          <button class="btn btn-primary" onclick="alert('Added to checkout (demo).')">Buy It Now</button>
+          <button class="btn btn-secondary" onclick="alert('Added to cart (demo).')">Add to cart</button>
+          <button class="btn btn-outline" onclick="toggleWatch()">Add to Watchlist</button>
+        </div>
+
+        <div class="shipping-box">
+          <div class="info-row">
+            <div class="info-label">Shipping:</div>
+            <div>
+              <strong>$4.63</strong> USPS Media Mail (sample rate).<br />
+              <span style="color: var(--ebay-gray);">Located in: United States</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">Delivery:</div>
+            <div>Estimated within 5–9 business days.</div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">Returns:</div>
+            <div>30 days returns. Buyer pays for return shipping.</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tabs: Item Specifics & Description -->
+    <section class="details-section">
+      <div class="tabs">
+        <button class="tab-btn active" onclick="openTab(this, 'specifics')">About this item</button>
+        <button class="tab-btn" onclick="openTab(this, 'features')">Special Features</button>
+        <button class="tab-btn" onclick="openTab(this, 'credits')">Cast &amp; Credits</button>
+      </div>
+
+      <!-- Tab 1: Item Specifics -->
+      <div id="specifics" class="tab-panel active">
+        <p class="synopsis">
+          <em>“The evolutionary next step in explosive action spectaculars is here!”</em>
+          Loaded with hours of special features including deleted scenes, making-of featurettes, and more,
+          this 2-disc edition of the first chapter in the <em>X-Men</em> saga was released in the United States
+          on <strong>April 21, 2009</strong>.
+        </p>
+
+        <div class="specs-grid">
+          <div class="spec-item"><span class="spec-key">Format</span><span>Blu-ray Disc (2-Disc Set)</span></div>
+          <div class="spec-item"><span class="spec-key">Release Date (US)</span><span>April 21, 2009</span></div>
+          <div class="spec-item"><span class="spec-key">Theatrical Year</span><span>2000</span></div>
+          <div class="spec-item"><span class="spec-key">Run Time</span><span>104 Minutes (Color)</span></div>
+          <div class="spec-item"><span class="spec-key">Rating</span><span>PG-13 (Sci-Fi Action Violence)</span></div>
+          <div class="spec-item"><span class="spec-key">UPC</span><span>024543575283</span></div>
+          <div class="spec-item"><span class="spec-key">Catalog #</span><span>2257528</span></div>
+          <div class="spec-item"><span class="spec-key">Region Code</span><span>Region A (US &amp; Canada)</span></div>
+          <div class="spec-item"><span class="spec-key">Video</span><span>AVC @ 31.4 Mbps, Widescreen 2.35:1</span></div>
+          <div class="spec-item"><span class="spec-key">Disc Specs</span><span>Disc 1: 50GB Dual Layer · Disc 2: 25GB Single Layer</span></div>
+          <div class="spec-item"><span class="spec-key">Audio</span><span>English 5.1 DTS-HD Master Audio; English, Spanish, French, Portuguese 5.1 Dolby Digital</span></div>
+          <div class="spec-item"><span class="spec-key">Subtitles</span><span>English SDH, Spanish, Korean, Portuguese, Cantonese, Mandarin</span></div>
+          <div class="spec-item"><span class="spec-key">Studio</span><span>20th Century Fox Home Entertainment</span></div>
+          <div class="spec-item"><span class="spec-key">Extras</span><span>BD-Live, Enhanced for D-Box Motion Control</span></div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Special Features -->
+      <div id="features" class="tab-panel">
+        <div class="features-grid">
+          <div class="feature-card">
+            <h3>Disc One</h3>
+            <ul>
+              <li>Audio Commentary by Bryan Singer and Brian Peck</li>
+              <li>Behind-the-Scenes Footage</li>
+              <li>Deleted/Extended Scenes with Optional Commentary</li>
+              <li><em>The Mutant Watch</em> Featurette</li>
+              <li>Charlie Rose Interview with Bryan Singer</li>
+              <li>Animatics</li>
+              <li>Character and Production Design Stills</li>
+              <li>Enhanced for D-Box Motion Control Systems</li>
+            </ul>
+          </div>
+          <div class="feature-card">
+            <h3>Disc Two</h3>
+            <ul>
+              <li>Introduction by Bryan Singer</li>
+              <li>Five-Part Interactive Documentary: <em>The Uncanny Suspects</em>; <em>X-Factor Costume/Makeup Tests and Image Gallery</em>; <em>Production Documentary Scrapbook</em>; <em>The Special Effects of the X-Men</em>; <em>Reflection of the X-Men Retrospective</em></li>
+              <li>Marketing the X-Men: Theatrical Trailers, TV Spots, and Internet Interstitials</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 3: Cast & Credits -->
+      <div id="credits" class="tab-panel">
+        <div class="specs-grid">
+          <div class="spec-item"><span class="spec-key">Director</span><span>Bryan Singer</span></div>
+          <div class="spec-item"><span class="spec-key">Music</span><span>Michael Kamen</span></div>
+          <div class="spec-item"><span class="spec-key">Starring</span><span>Patrick Stewart, Hugh Jackman, Ian McKellen, Halle Berry, Famke Janssen, James Marsden, Bruce Davison, Rebecca Romijn-Stamos, Ray Park, Anna Paquin</span></div>
+          <div class="spec-item"><span class="spec-key">Production Companies</span><span>Twentieth Century Fox, Marvel Entertainment Group, The Donners' Company, Bad Hat Harry</span></div>
+          <div class="spec-item"><span class="spec-key">Copyright</span><span>© 2000 Twentieth Century Fox Film Corporation; © 2009 Twentieth Century Fox Home Entertainment LLC</span></div>
+          <div class="spec-item"><span class="spec-key">Distribution</span><span>Printed in U.S.A. For distribution only in the United States, its possessions, and Canada</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Mock eBay.com (en-US) product listing page created for demonstration purposes. Product details match the provided Blu-ray cover artwork.
+  </footer>
+
+  <script>
+    function swapImage(btn, src, alt) {
+      document.getElementById('mainImg').src = src;
+      document.getElementById('mainImg').alt = alt;
+      document.querySelectorAll('.thumb-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    let watching = false;
+    function toggleWatch() {
+      watching = !watching;
+      document.getElementById('watchBtn').textContent = watching ? '♥ 13 watchers' : '♡ 12 watchers';
+    }
+
+    function openTab(btn, panelId) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(panelId).classList.add('active');
+    }
+  </script>
+</body>
+</html>
